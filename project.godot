@@ -1,0 +1,297 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=4
+
+_global_script_classes=[ {
+"base": "Node2D",
+"class": "Board",
+"language": "GDScript",
+"path": "res://board/board.gd"
+}, {
+"base": "Node2D",
+"class": "CommandInterpreter",
+"language": "GDScript",
+"path": "res://commander/command_interpreter.gd"
+}, {
+"base": "HTTPRequest",
+"class": "FirebaseAuth",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/auth/auth.gd"
+}, {
+"base": "Node",
+"class": "FirebaseDatabase",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/database/database.gd"
+}, {
+"base": "Node",
+"class": "FirebaseDatabaseReference",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/database/reference.gd"
+}, {
+"base": "Node",
+"class": "FirebaseDatabaseStore",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/database/database_store.gd"
+}, {
+"base": "Node",
+"class": "FirebaseDynamicLinks",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/dynamiclinks/dynamiclinks.gd"
+}, {
+"base": "Node",
+"class": "FirebaseFirestore",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/firestore/firestore.gd"
+}, {
+"base": "Resource",
+"class": "FirebaseResource",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/database/resource.gd"
+}, {
+"base": "Node",
+"class": "FirebaseStorage",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/storage/storage.gd"
+}, {
+"base": "Reference",
+"class": "FirebaseUserData",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/auth/user_data.gd"
+}, {
+"base": "Reference",
+"class": "FirestoreCollection",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/firestore/firestore_collection.gd"
+}, {
+"base": "Reference",
+"class": "FirestoreDocument",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/firestore/firestore_document.gd"
+}, {
+"base": "Reference",
+"class": "FirestoreQuery",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/firestore/firestore_query.gd"
+}, {
+"base": "Reference",
+"class": "FirestoreTask",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/firestore/firestore_task.gd"
+}, {
+"base": "RigidBody2D",
+"class": "Letter",
+"language": "GDScript",
+"path": "res://letter/letter.gd"
+}, {
+"base": "Control",
+"class": "Page",
+"language": "GDScript",
+"path": "res://page.gd"
+}, {
+"base": "Reference",
+"class": "StorageReference",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/storage/storage_reference.gd"
+}, {
+"base": "Reference",
+"class": "StorageTask",
+"language": "GDScript",
+"path": "res://addons/godot-firebase/storage/storage_task.gd"
+}, {
+"base": "Timer",
+"class": "WaitTimer",
+"language": "GDScript",
+"path": "res://utils/wait_timer.gd"
+} ]
+_global_script_class_icons={
+"Board": "",
+"CommandInterpreter": "",
+"FirebaseAuth": "",
+"FirebaseDatabase": "",
+"FirebaseDatabaseReference": "",
+"FirebaseDatabaseStore": "",
+"FirebaseDynamicLinks": "",
+"FirebaseFirestore": "",
+"FirebaseResource": "",
+"FirebaseStorage": "",
+"FirebaseUserData": "",
+"FirestoreCollection": "",
+"FirestoreDocument": "",
+"FirestoreQuery": "",
+"FirestoreTask": "",
+"Letter": "",
+"Page": "",
+"StorageReference": "",
+"StorageTask": "",
+"WaitTimer": ""
+}
+
+[AppLovin]
+
+SdkKey="CgG1BtqwUb8gNyhBVM-6AoTTU-yyGD9UyFS4QZzB7qdKR94hTICWTvRbNbGfmkw9VEQ8cUSDZFXLFELip15EZB"
+
+[Appodeal]
+
+AppKey="a22f10384563bb5e40ddf06ebc363597abdb9fe7a7cce146"
+
+[ByteBrew]
+
+GameId="wTOMkbZvg"
+SdkKey="C61EyZUvx1lVi1CxTlkKzd9uaMrHMV+d4+Xd9acxTDhMjXeNsVokun61wgHZ0FcX"
+
+[LionStudios]
+
+AdjustAppToken="9w2hansma58g"
+
+[Tenjin]
+
+ApiKey="USAZEUAG1YYBVRWWY4NP1HZAVYGPDHRY"
+
+[admob]
+
+config={
+"banner": {
+"position": 0,
+"show_instantly": false,
+"size": "MEDIUM_RECTANGLE",
+"unit_ids": {
+"Android": {
+"standard": "ca-app-pub-3940256099942544/6300978111"
+},
+"iOS": {
+"standard": "ca-app-pub-3940256099942544/2934735716"
+}
+}
+},
+"debug": {
+"is_test_europe_user_consent": false
+},
+"general": {
+"is_enabled": false,
+"is_for_child_directed_treatment": false,
+"max_ad_content_rating": "PG"
+},
+"interstitial": {
+"unit_ids": {
+"Android": {
+"standard": "ca-app-pub-1455537996122010/3018625367"
+},
+"iOS": {
+"standard": "ca-app-pub-1455537996122010/3018625367"
+}
+}
+},
+"rewarded": {
+"unit_ids": {
+"Android": {
+"standard": "ca-app-pub-3940256099942544/5224354917"
+},
+"iOS": {
+"standard": "ca-app-pub-3940256099942544/1712485313"
+}
+}
+},
+"rewarded_interstitial": {
+"unit_ids": {
+"Android": {
+"standard": "ca-app-pub-3940256099942544/5354046379"
+},
+"iOS": {
+"standard": "ca-app-pub-3940256099942544/6978759866"
+}
+}
+}
+}
+
+[application]
+
+config/name="Squabble"
+run/main_scene="res://init.tscn"
+boot_splash/image="res://blank_splash_dark.png"
+boot_splash/bg_color=Color( 0.0196078, 0.027451, 0.0313726, 1 )
+config/icon="res://app_icon.png"
+config/macos_native_icon="res://app_icon.png"
+config/windows_native_icon="res://app_icon.png"
+config/auto_accept_quit=false
+config/quit_on_go_back=false
+
+[autoload]
+
+Globals="*res://globals.tscn"
+JSONLoader="*res://utils/json_loader.tscn"
+Firebase="*res://addons/godot-firebase/firebase/firebase.tscn"
+FirebaseFirestoreDocument="*res://mobile/firebase_firestore_document.tscn"
+GameLoader="*res://game_loader/game_loader.tscn"
+GooglePlayGames="*res://mobile/google_play_games.tscn"
+GoogleIapModule="*res://mobile/google_iap_module.tscn"
+FirebaseAnalytics="*res://mobile/firebase_analytics.tscn"
+Tenjin="*res://mobile/tenjin.tscn"
+WordList="*res://word_list/word_list.tscn"
+Audio="*res://audio/audio.tscn"
+Loading="*res://loading/loading.tscn"
+Appodeal="*res://mobile/appodeal.tscn"
+ByteBrew="*res://mobile/bytebrew.tscn"
+facebook="*res://mobile/facebook.gd"
+Analytics="*res://mobile/analytics.tscn"
+DebugTools="*res://debug_tools/debug_tools.tscn"
+ApplovinMax="*res://scripts/applovin_max.gd"
+
+[compression]
+
+formats/zstd/long_distance_matching=true
+formats/zstd/compression_level=20
+formats/zlib/compression_level=5
+formats/gzip/compression_level=5
+
+[display]
+
+window/size/width=946
+window/size/height=2048
+window/size/test_width=425
+window/size/test_height=921
+window/handheld/orientation="portrait"
+window/stretch/mode="2d"
+window/stretch/aspect="keep"
+
+[editor_plugins]
+
+enabled=PoolStringArray( "res://addons/godot-firebase/plugin.cfg" )
+
+[firebase]
+
+environment_variables/apiKey="AIzaSyA2r20IJoBSJ5cj0yiJcTsR0zxLEza-1QQ"
+environment_variables/authDomain="squabble-5848595.firebaseapp.com"
+environment_variables/databaseURL="https://squabble-5848595-default-rtdb.firebaseio.com"
+environment_variables/projectId="squabble-5848595"
+environment_variables/storageBucket="squabble-5848595.appspot.com"
+environment_variables/messagingSenderId="520978323500"
+environment_variables/appId="1:520978323500:web:de85db37e4b759fc1f5989"
+environment_variables/measurementId="G-2QLMDJ39SK"
+environment_variables/clientId="520978323500-eoacpftb1hnetm2rjn4gntn97f61ocqe.apps.googleusercontent.com"
+environment_variables/clientSecret="QCBBNOKcvDQbaTfQjOJsDXTg"
+environment_variables/domainUriPrefix=""
+
+[gdnative]
+
+singletons=[  ]
+singletons_disabled=[  ]
+
+[input_devices]
+
+pointing/emulate_touch_from_mouse=true
+
+[rendering]
+
+quality/driver/driver_name="GLES2"
+quality/driver/fallback_to_gles2=true
+quality/intended_usage/framebuffer_allocation=0
+quality/intended_usage/framebuffer_allocation.mobile=0
+vram_compression/import_etc=true
+vram_compression/import_pvrtc=true
+environment/default_clear_color=Color( 0, 0, 0, 1 )

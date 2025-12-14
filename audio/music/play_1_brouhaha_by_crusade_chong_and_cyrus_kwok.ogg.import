@@ -1,0 +1,15 @@
+[remap]
+
+importer="ogg_vorbis"
+type="AudioStreamOGGVorbis"
+path="res://.import/play_1_brouhaha_by_crusade_chong_and_cyrus_kwok.ogg-cb59211acfd252faf083af17012a75d4.oggstr"
+
+[deps]
+
+source_file="res://audio/music/play_1_brouhaha_by_crusade_chong_and_cyrus_kwok.ogg"
+dest_files=[ "res://.import/play_1_brouhaha_by_crusade_chong_and_cyrus_kwok.ogg-cb59211acfd252faf083af17012a75d4.oggstr" ]
+
+[params]
+
+loop=false
+loop_offset=0
